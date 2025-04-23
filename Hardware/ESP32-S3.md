@@ -1,10 +1,8 @@
-# ESP32-S3
-
-## References
+# References
 https://www.luisllamas.es/en/esp32-s3-hardware-details-pinout/
 https://www.phippselectronics.com/the-esp32-s3-devkitc-1-pinouts/
 
-## PIN Allocation
+# PIN Allocation
 
 Pins listed in physical order, top to bottom (if physically looking at device with CPU at top and USB sockets at the bottom).
 
