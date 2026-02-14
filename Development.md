@@ -75,6 +75,18 @@ LED updates are run more frequently - the default is more like 180-200fps. There
 
 Timing is generally based on time deltas rather than frames, so timing of effects etc. is independent to update rates.
 
+# Battery Issues
+
+During testing, devices suffered from random occasional restarts and/or reboot cycles which was tracked down to `bleGamepad.begin(&bleGamepadConfig);` - i.e. when bluetooth starts to be used. Reading up, BLE/WiFi spikes can be as high as 350mA, and the 3.3v rail can sag down to 2.8-3.0v - even battery measuring 3.6v was dropping out. No crash log was being generated and no brownout reset was happening. Best described as a silent reboot.
+
+Advice given is to add a 100-470uF electrolytic/tantalum capacitor on the 3.3v rail and both a 1uF and a 0.1uF ceramic capacitor close to the ESP32-S3. They can of course be squished together but distance isn't as important for the large electrolytic.
+
+Didn't help, and in fact introduced some weird stuff with the ESP32-S3. There was more success putting capacitors on the power input of the Buck Module the battery was going through to power the ESP32-S3. Suspect the buck module wasn't up to the job. Was rated for 600ma, which should be almost twice what the ESP32-S3 should draw, but - you know how it goes sometimes.
+
+- [Brownout Info](https://embeddedprep.com/esp32-brownout-tutorials/)
+
+Also tried running device off a desktop PSU with voltage and current monitoring in place of battery - still reset.
+
 # References
 
 Uses libraries including...
