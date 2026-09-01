@@ -14,3 +14,5 @@
 Mad about controller latencies? Check out places like https://gamepadla.com/
 
 Button press to final controller activation in host OS latency for this device.......... no idea :)
+
+Reminder that for Guitar Hero/Rock Band type stuff, latency compensation is built into the games.

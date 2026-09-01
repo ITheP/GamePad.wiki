@@ -25,6 +25,8 @@ So huge amounts of LEDs sound great, but logistically you might want to be somew
 
 USB power rather than battery will of course remove the problem of battery life.
 
+Reality check - having a guitar controller with 50-60 LED's on all flashing on and off worked well.
+
 # Power observations
 
 Personal experience - test rig with 64 rgb pixels had zero problem off a bog standard USB socket.
@@ -38,3 +40,5 @@ Having 8x8 LED test board plugged in ate an extra ~0.04 watts/~20mA of power wit
 OLED screen measured around ~0.02 watts power/~10mA (device specs specify max ~0.08w)
 
 18650 using 1watt of power theoretically might go for about 10 hours in ideal conditions.
+
+LED brightness will affect power usage - do you really need full brightness where you might be able to tune things down a bit? ControllerConfig.h has a setting for overall brightness.
