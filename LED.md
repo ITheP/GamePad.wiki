@@ -41,4 +41,4 @@ OLED screen measured around ~0.02 watts power/~10mA (device specs specify max ~0
 
 18650 using 1watt of power theoretically might go for about 10 hours in ideal conditions.
 
-LED brightness will affect power usage - do you really need full brightness where you might be able to tune things down a bit? ControllerConfig.h has a setting for overall brightness.
+LED brightness will affect power usage - do you really need full brightness where you might be able to tune things down a bit? Controller_Config.h has a setting for overall brightness.
